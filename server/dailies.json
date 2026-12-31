@@ -740,5 +740,12 @@
   "code": "AwnYya7RE_8qqin-AA",
   "size": 9,
   "rounds": 10
+ },
+ {
+  "date": "2027-01-10",
+  "name": "Degree of Difficulty",
+  "code": "Awr_vj4NAVKDREVKKHAA",
+  "size": 10,
+  "rounds": 13
  }
 ]
